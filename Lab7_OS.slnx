@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../client/client.vcxproj" />
+  <Project Path="../journal/journal.vcxproj" />
+  <Project Path="Lab7_OS.vcxproj" />
+</Solution>
